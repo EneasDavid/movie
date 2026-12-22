@@ -326,3 +326,7 @@ dos originais (e apague os antigos, pra não duplicar no catálogo).
 https://resend.com/domains/05261224-c0b3-4585-b0d5-ece275522c89
 https://console.upstash.com/redis/4b2b3e3d-9675-448b-a4de-398b75b7eed3/data-browser
 https://console.cloud.google.com/iam-admin/serviceaccounts/details/100382320512239714319/keys?project=movie-privet&supportedpurview=project
+
+## Contexto técnico de portfólio
+
+Este projeto permite estudar streaming HTTP, proxy de arquivos, cache, integração com armazenamento externo e concorrência em Go, com cliente React. A arquitetura de usuário único e sem login limita o uso a um ambiente controlado; uma implantação compartilhada exigiria controles de acesso e autorização. Utilize somente mídia própria ou licenciada para distribuição e não exponha catálogos privados nem chaves de API.
